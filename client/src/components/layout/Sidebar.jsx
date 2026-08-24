@@ -4,6 +4,7 @@ import {
   Languages, Files, Settings, ChevronLeft, ChevronRight
 } from "lucide-react";
 import { useLanguage } from "../../context/LanguageContext";
+import logoSrc from "../../assets/logo.jpeg";
 
 export default function Sidebar({ collapsed, onToggle }) {
   const { t } = useLanguage();
@@ -30,7 +31,7 @@ export default function Sidebar({ collapsed, onToggle }) {
       {/* Brand */}
       <div className="flex h-[64px] items-center gap-3 border-b border-slate-100 px-4">
         <div className="grid h-12 w-12 shrink-0 overflow-hidden place-items-center rounded-xl bg-navy-700 text-white shadow-sm">
-          <img src="/src/assets/logo.jpeg" alt="NyaySarthi Logo" className="h-full w-full object-cover" />
+          <img src={logoSrc} alt="NyaySarthi Logo" className="h-full w-full object-cover" />
         </div>
         {!collapsed && (
           <div className="min-w-0">

@@ -2,6 +2,7 @@ import { NavLink } from "react-router-dom";
 import { useEffect, useRef } from "react";
 import { X, Home, FolderOpen, MessageCircle, FileText, Landmark, MapPin, Languages, Files, Settings } from "lucide-react";
 import { useLanguage } from "../../context/LanguageContext";
+import logoSrc from "../../assets/logo.jpeg";
 
 const itemDefs = [
   ["/dashboard", "nav.home",      Home],
@@ -39,7 +40,7 @@ export default function MobileMenu({ open, onClose }) {
         <div className="flex h-[64px] items-center justify-between border-b border-slate-100 px-5">
           <div className="flex items-center gap-3">
             <div className="grid h-10 w-10 overflow-hidden place-items-center rounded-lg bg-navy-700 text-white">
-              <img src="/src/assets/logo.jpeg" alt="NyaySarthi Logo" className="h-full w-full object-cover" />
+              <img src={logoSrc} alt="NyaySarthi Logo" className="h-full w-full object-cover" />
             </div>
             <span className="text-[16px] font-extrabold text-navy-700">NyaySarthi</span>
           </div>

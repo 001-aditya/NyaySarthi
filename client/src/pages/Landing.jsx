@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { ArrowRight, CheckCircle2, FileText, Landmark, MapPin, ShieldCheck, Sparkles, Languages, MessageCircle } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "../context/LanguageContext";
+import logoSrc from "../assets/logo.jpeg";
 
 const featureIcons = [MessageCircle, FileText, Landmark, MapPin, Languages];
 
@@ -30,7 +31,7 @@ export default function Landing() {
       <header className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
         <div className="flex items-center gap-3">
           <div className="grid h-14 w-14 overflow-hidden place-items-center rounded-xl bg-navy-700 text-white shadow-sm">
-            <img src="/src/assets/logo.jpeg" alt="NyaySarthi Logo" className="h-full w-full object-cover" />
+            <img src={logoSrc} alt="NyaySarthi Logo" className="h-full w-full object-cover" />
           </div>
           <div>
             <div className="text-[17px] font-extrabold text-navy-700">NyaySarthi</div>
@@ -121,7 +122,7 @@ export default function Landing() {
               className="relative flex items-center justify-center"
             >
               <div className="absolute -inset-6 rounded-3xl bg-teal-100/40 blur-3xl" aria-hidden="true" />
-              <img src="/src/assets/logo.jpeg" alt="NyaySarthi Logo" className="relative z-10 w-full max-w-md rounded-2xl shadow-2xl object-cover" />
+              <img src={logoSrc} alt="NyaySarthi Logo" className="relative z-10 w-full max-w-md rounded-2xl shadow-2xl object-cover" />
             </motion.div>
           </div>
         </section>

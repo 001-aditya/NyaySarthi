@@ -1,5 +1,6 @@
 import { Bell, Search, Menu } from "lucide-react";
 import { useLanguage } from "../../context/LanguageContext";
+import logoSrc from "../../assets/logo.jpeg";
 
 export default function Header({ onMenu }) {
   const { lang, setLang, t } = useLanguage();
@@ -18,7 +19,7 @@ export default function Header({ onMenu }) {
         {/* Mobile brand */}
         <div className="flex items-center gap-2 lg:hidden">
           <div className="grid h-8 w-8 shrink-0 overflow-hidden place-items-center rounded-lg bg-navy-700 text-white">
-            <img src="/src/assets/logo.jpeg" alt="NyaySarthi Logo" className="h-full w-full object-cover" />
+            <img src={logoSrc} alt="NyaySarthi Logo" className="h-full w-full object-cover" />
           </div>
           <span className="hidden text-[15px] font-extrabold text-navy-700 xs:block sm:block">NyaySarthi</span>
         </div>
